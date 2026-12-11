@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apb05.github.io/b2w-serenity/sitemap.xml
